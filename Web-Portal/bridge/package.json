@@ -1,0 +1,13 @@
+{
+  "name": "bridge-service",
+  "version": "1.0.0",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "convex": "^1.13.0",
+    "ws": "^8.18.0",
+    "node-fetch": "^3.3.2"
+  }
+}

@@ -1,0 +1,65 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/Web-Portal/node_modules
+/Web-Portal/bridge/node_modules
+/Web-Portal/.pnp
+/Web-Portal/.pnp.*
+/Web-Portal/.yarn/*
+/Web-Portal/.yarn/patches
+/Web-Portal/.yarn/plugins
+/Web-Portal/.yarn/releases
+/Web-Portal/.yarn/versions
+
+# testing
+/Web-Portal/coverage
+
+# next.js
+/Web-Portal/.next/
+/Web-Portal/out/
+
+# production
+/Web-Portal/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+/Web-Portal/npm-debug.log*
+/Web-Portal/yarn-debug.log*
+/Web-Portal/yarn-error.log*
+/Web-Portal/.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+/Web-Portal/.env*
+
+# vercel
+/Web-Portal/.vercel
+
+# typescript
+/Web-Portal/*.tsbuildinfo
+/Web-Portal/next-env.d.ts
+
+# Python
+Core/admin/venv/
+Core/admin/__pycache__/
+
+# Logs and binaries
+Core/coordinator/*.log
+Core/coordinator/coordinator
+Core/coordinator/src/*.o
+Core/worker/*.o
+Core/worker/worker
+
+# Node
+Web-Portal/node_modules/
+
+Core/admin/venv/
+Core/admin/__pycache__/
+Core/coordinator/*.log
+Core/coordinator/src/*.o
+Core/coordinator/coordinator
+Core/worker/*.o
+Core/worker/worker
+
