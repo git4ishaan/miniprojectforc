@@ -1,0 +1,17 @@
+{
+  "name": "Campus Distributed Computing System",
+  "short_name": "CDCS",
+  "description": "CDCS — distributed compute dashboard",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#FF6B6B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "48x48",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
